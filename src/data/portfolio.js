@@ -1,0 +1,58 @@
+export const portfolioItems = [
+  {
+    id: '1',
+    title: 'Вхідні двері та козирок, приватний будинок',
+    category: 'Металеві двері',
+    image: '/images/metalevi-dveri/dveri-1.png',
+    location: 'Харків',
+  },
+  {
+    id: '2',
+    title: 'Відсувні ворота з автоматикою',
+    category: 'Ворота',
+    image: '/images/vorota/vorota-main.png',
+    location: 'Харківська обл.',
+  },
+  {
+    id: '3',
+    title: 'Решітки на вікна та рольставні',
+    category: 'Решітки на вікна',
+    image: '/images/reshitki/reshitki-main.png',
+    location: 'Харків',
+  },
+  {
+    id: '4',
+    title: 'Металева огорожа та ковані елементи',
+    category: 'Металеві огорожі',
+    image: '/images/ogorozhi/ogorozhi-2.png',
+    location: 'Харківська обл.',
+  },
+  {
+    id: '5',
+    title: 'Козирки над входом, офісна будівля',
+    category: 'Козирки',
+    image: '/images/kozirki/kozirki-1.jpg',
+    location: 'Харків',
+  },
+  {
+    id: '6',
+    title: 'МДФ фасади для меблів',
+    category: 'МДФ фасади',
+    image: '/images/mdf/mdf-1.png',
+    location: 'Харків',
+  },
+  {
+    id: '7',
+    title: 'Ковані вироби: мангали, перила, люстри',
+    category: 'Ковані вироби',
+    image: '/images/kovani/kovani-1.png',
+    location: 'Харків',
+  },
+  {
+    id: '8',
+    title: 'Металопластикові вікна та балконні блоки',
+    category: 'Металопластикові вікна',
+    image: '/images/vikna/vikna-1.png',
+    location: 'Харків',
+  },
+]
