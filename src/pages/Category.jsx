@@ -35,7 +35,7 @@ export default function Category() {
       }}
     >
       <SeoHead
-        title={`${category.title} — Sezam Харків`}
+        title={`${category.title} — Svitart Deko Харків`}
         description={`${category.shortDescription} Замовити ${category.title.toLowerCase()} в Харкові.`}
         canonicalPath={canonicalPath}
         ogImage={category.image}

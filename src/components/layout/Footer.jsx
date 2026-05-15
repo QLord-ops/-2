@@ -179,7 +179,7 @@ export default function Footer() {
                 +38 (095) 322-92-83
               </a>
               <a
-                href="mailto:sezam95@ukr.net"
+                href="mailto:info@svitart-deko.com.ua"
                 style={{
                   fontSize: '0.875rem',
                   color: 'rgba(255,255,255,0.55)',
@@ -188,7 +188,7 @@ export default function Footer() {
                 onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--color-white)' }}
                 onMouseLeave={(e) => { e.currentTarget.style.color = 'rgba(255,255,255,0.55)' }}
               >
-                sezam95@ukr.net
+                info@svitart-deko.com.ua
               </a>
             </address>
           </div>
@@ -246,7 +246,7 @@ export default function Footer() {
                 color: 'rgba(255,255,255,0.25)',
               }}
             >
-              © {new Date().getFullYear()} Sezam. Усі права захищені.
+              © {new Date().getFullYear()} Svitart Deko. Усі права захищені.
             </span>
             <span
               style={{

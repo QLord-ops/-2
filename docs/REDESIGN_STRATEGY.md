@@ -1,4 +1,4 @@
-# Sezam — Premium Redesign Strategy
+# Svitart Deko — Premium Redesign Strategy
 
 ## Art direction
 - **Premium industrial / architectural**: confident, high-end, not "local catalog". Large compositional blocks, strong contrast, restrained palette.

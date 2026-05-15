@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import SeoHead from '../components/SeoHead'
 import Container from '../components/ui/Container'
 import Button from '../components/ui/Button'
 import { fadeUp, staggerContainer } from '../lib/motion'
@@ -30,8 +31,8 @@ const contactInfo = [
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
     ),
     label: 'Email',
-    value: 'sezam95@ukr.net',
-    href: 'mailto:sezam95@ukr.net',
+    value: 'info@svitart-deko.com.ua',
+    href: 'mailto:info@svitart-deko.com.ua',
   },
   {
     icon: (
@@ -97,6 +98,11 @@ export default function Contacts() {
 
   return (
     <div className="contacts-page" style={{ paddingTop: 'var(--space-128)', paddingBottom: 'var(--space-112)' }}>
+      <SeoHead
+        title="Контакти Svitart Deko — Металеві двері та ворота в Харкові"
+        description="Зв'яжіться зі Svitart Deko для замовлення металевих дверей, воріт та конструкцій. Адреса, телефони, форма зворотного зв'язку."
+        canonicalPath="/contacts"
+      />
       {/* Page header */}
       <Container>
         <motion.nav
@@ -469,14 +475,14 @@ export default function Contacts() {
               }}
             >
               <iframe
-                src="https://www.google.com/maps?q=Сезам,+вулиця+Григорія+Сковороди+56/1,+Харків&z=16&hl=uk&output=embed"
+                src="https://www.google.com/maps?q=Світарт Деко,+вулиця+Григорія+Сковороди+56/1,+Харків&z=16&hl=uk&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, display: 'block', borderRadius: '16px' }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Сезім — Харків, вул. Григорія Сковороди 56/1"
+                title="Svitart Deko — Харків, вул. Григорія Сковороди 56/1"
               />
             </div>
 

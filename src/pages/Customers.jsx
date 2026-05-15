@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
+import SeoHead from '../components/SeoHead'
 import Container from '../components/ui/Container'
 import Button from '../components/ui/Button'
 import ReviewModal from '../components/ui/ReviewModal'
@@ -54,6 +55,11 @@ export default function Customers() {
         background: 'var(--color-white)',
       }}
     >
+      <SeoHead
+        title="Відгуки клієнтів Svitart Deko — Металеві двері та ворота"
+        description="Що кажуть наші клієнти про Svitart Deko. Відгуки про встановлення дверей, воріт та виготовлення металоконструкцій у Харкові."
+        canonicalPath="/customers"
+      />
       <Container>
         {/* Hero */}
         <motion.div

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import SeoHead from '../components/SeoHead'
 import Container from '../components/ui/Container'
 import { portfolioItems } from '../data/portfolio'
 import { staggerContainer } from '../lib/motion'
@@ -16,6 +17,11 @@ const gridSpans = [
 export default function Portfolio() {
   return (
     <div className="page-portfolio" style={{ background: 'var(--color-offwhite)', paddingTop: 'var(--space-128)', paddingBottom: 'var(--space-128)' }}>
+      <SeoHead
+        title="Портфоліо Svitart Deko — Наші роботи в Харкові"
+        description="Перегляньте фото виконаних проєктів Svitart Deko: вхідні двері, ворота, решітки та металоконструкції на реальних об'єктах."
+        canonicalPath="/portfolio"
+      />
       <Container>
         {/* Hero */}
         <motion.div

@@ -70,7 +70,8 @@ export default function HeroSection() {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
+          poster="/images/metalevi-dveri/dveri-1.png"
           className="hero-video hero-video-desktop"
           style={{
             width: '100%',
@@ -84,7 +85,8 @@ export default function HeroSection() {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
+          poster="/images/metalevi-dveri/dveri-1.png"
           className="hero-video hero-video-mobile"
           style={{
             width: '100%',

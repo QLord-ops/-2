@@ -10,11 +10,11 @@ import { siteUrl } from '../../lib/seo'
 const localBusinessJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
-  name: 'Sezam',
+  name: 'Svitart Deko',
   description: 'Металеві двері, ворота та конструкції у Харкові. Виробництво, замір, монтаж. Загальнобудівельні роботи.',
   url: siteUrl || undefined,
   telephone: '+380677527969',
-  email: 'sezam95@ukr.net',
+  email: 'info@svitart-deko.com.ua',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'вул. Григорія Сковороди 56/1',

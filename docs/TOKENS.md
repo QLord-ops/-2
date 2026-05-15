@@ -1,4 +1,4 @@
-# Design Tokens — Sezam
+# Design Tokens — Svitart Deko
 
 ## Colors
 - **Graphite (dark)**: #1a1d21, #252a30, #2d333b
