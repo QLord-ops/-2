@@ -2,7 +2,7 @@ import React from 'react'
 
 // tg:// — открывает Telegram Desktop напрямую (работает при блокировке t.me)
 // https://t.me — запасной вариант для браузера
-const TELEGRAM = 'tg://resolve?domain=sezamkharkiv'
+const TELEGRAM = 'tg://resolve?domain=svitart-deko'
 const WHATSAPP = 'https://wa.me/message/224RDK3ESDDQA1'
 
 export const messengerLinks = [

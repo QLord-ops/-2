@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import SeoHead from '../components/SeoHead'
 import Container from '../components/ui/Container'
 import { categories } from '../data/categories'
 import { staggerContainer } from '../lib/motion'
@@ -10,6 +11,11 @@ const rest = categories.slice(2)
 export default function Products() {
   return (
     <div className="page-products" style={{ background: 'var(--color-white)', paddingTop: 'var(--space-128)', paddingBottom: 'var(--space-128)' }}>
+      <SeoHead
+        title="Каталог продукції Svitart Deko — Металеві двері, ворота, конструкції"
+        description="Перегляньте повний каталог продукції Svitart Deko: вхідні двері, в'їзні ворота, віконні решітки та інші вироби з металу в Харкові."
+        canonicalPath="/products"
+      />
       <Container>
         {/* Page hero */}
         <motion.div

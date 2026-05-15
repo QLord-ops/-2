@@ -60,8 +60,8 @@ export default function Logo({ className, style, variant = 'header', animateOnVi
         }}
       >
         <img
-          src="/sezam-logo.png"
-          alt="Sezam"
+          src="/svitart-logo.png"
+          alt="Svitart Deko"
           className={className}
           style={{
             height: defaultHeight,

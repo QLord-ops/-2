@@ -40,10 +40,10 @@ const points = [
   },
 ]
 
-export default function WhySezamSection() {
+export default function WhySvitartSection() {
   return (
     <section
-      className="why-sezam-section"
+      className="why-svitart-section"
       style={{
         paddingTop: 'var(--space-128)',
         paddingBottom: 'var(--space-128)',
@@ -121,7 +121,7 @@ export default function WhySezamSection() {
             >
               Чому обирають
               <br />
-              <span style={{ color: 'var(--color-accent)' }}>Sezam</span>
+              <span style={{ color: 'var(--color-accent)' }}>Svitart Deko</span>
             </h2>
             <p
               style={{
@@ -299,7 +299,7 @@ export default function WhySezamSection() {
           }
         }
         @media (max-width: 768px) {
-          .why-sezam-section { padding-top: var(--space-96) !important; padding-bottom: var(--space-96) !important; }
+          .why-svitart-section { padding-top: var(--space-96) !important; padding-bottom: var(--space-96) !important; }
         }
         @media (max-width: 640px) {
           .why-grid { gap: 2rem !important; }
@@ -308,7 +308,7 @@ export default function WhySezamSection() {
           .why-stat-divider { display: none !important; }
         }
         @media (max-width: 480px) {
-          .why-sezam-section { padding-top: var(--space-80) !important; padding-bottom: var(--space-80) !important; }
+          .why-svitart-section { padding-top: var(--space-80) !important; padding-bottom: var(--space-80) !important; }
           .why-grid { gap: 1.5rem !important; }
           .why-stats-row { flex-direction: column !important; gap: 1rem !important; align-items: flex-start; }
           .why-stat-item .why-stat-value { font-size: 2rem !important; }

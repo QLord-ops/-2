@@ -1,4 +1,4 @@
-# Sezam — Architecture & Planning
+# Svitart Deko — Architecture & Planning
 
 ## 1. Sitemap
 
@@ -25,7 +25,7 @@
 | 4 | How we work | 5 steps: Заявка → Консультація → Замір → Виготовлення → Монтаж |
 | 5 | Popular solutions | Highlighted product/solution cards |
 | 6 | Completed projects | Gallery of portfolio items |
-| 7 | Why choose Sezam | Differentiators / USPs |
+| 7 | Why choose Svitart Deko | Differentiators / USPs |
 | 8 | Customer reviews | Testimonials carousel or grid |
 | 9 | FAQ | Accordion |
 | 10 | Final CTA | Consultation / callback block |
@@ -60,7 +60,7 @@
 - `HowWeWorkSection.jsx`
 - `PopularSolutionsSection.jsx`
 - `PortfolioGallerySection.jsx`
-- `WhySezamSection.jsx`
+- `WhySvitart DekoSection.jsx`
 - `ReviewsSection.jsx`
 - `FaqSection.jsx`
 - `CtaSection.jsx`
@@ -95,5 +95,5 @@
 - All section titles, CTAs, and trust lines in Ukrainian as specified.
 - Categories: 10 items with short descriptions.
 - Steps: Заявка, Консультація, Замір, Виготовлення, Монтаж.
-- Footer: Sezam, адреса Пушкінська 56, телефони, email sezam95@ukr.net, години роботи.
+- Footer: Svitart Deko, адреса Пушкінська 56, телефони, email info@svitart-deko.com.ua, години роботи.
 - Contacts page: contact cards, callback form, map placeholder, Telegram/WhatsApp/Viber.

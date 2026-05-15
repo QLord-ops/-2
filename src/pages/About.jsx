@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import SeoHead from '../components/SeoHead'
 import Container from '../components/ui/Container'
 import Button from '../components/ui/Button'
 import { aboutImage } from '../data/images'
@@ -46,6 +47,11 @@ const stats = [
 export default function About() {
   return (
     <div className="page-about" style={{ paddingTop: 'var(--space-128)' }}>
+      <SeoHead
+        title="Про компанію Svitart Deko — Виробництво металевих конструкцій у Харкові"
+        description="Понад 27 років досвіду у виробництві металевих дверей, воріт та конструкцій. Дізнайтесь більше про Svitart Deko."
+        canonicalPath="/about"
+      />
       {/* Hero */}
       <section style={{ marginBottom: 'var(--space-96)' }}>
         <Container>
@@ -103,7 +109,7 @@ export default function About() {
                   marginBottom: '1.25rem',
                 }}
               >
-                Про Sezam
+                Про Svitart Deko
               </h1>
               <p
                 style={{
@@ -138,7 +144,7 @@ export default function About() {
             >
               <img
                 src={aboutImage}
-                alt="Sezam — виробництво металевих дверей та конструкцій"
+                alt="Svitart Deko — виробництво металевих дверей та конструкцій"
                 loading="lazy"
                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               />

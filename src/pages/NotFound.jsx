@@ -16,7 +16,7 @@ export default function NotFound() {
       }}
     >
       <SeoHead
-        title="Сторінку не знайдено — Sezam Харків"
+        title="Сторінку не знайдено — Svitart Deko Харків"
         description="Запитана сторінка не існує. Поверніться на головну або перейдіть до каталогу продукції."
       />
       <Container>

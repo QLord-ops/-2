@@ -3,7 +3,7 @@ export const FORMSUBMIT_URL = `https://formsubmit.co/${FORM_EMAIL}`
 
 export async function submitCallbackForm({ name, phone, message }) {
   const body = new FormData()
-  body.append('_subject', 'Нова заявка на дзвінок — Sezam')
+  body.append('_subject', 'Нова заявка на дзвінок — Svitart Deko')
   body.append('_template', 'table')
   body.append('_captcha', 'false')
   body.append('Ім\'я', name)
@@ -20,7 +20,7 @@ export async function submitCallbackForm({ name, phone, message }) {
 
 export async function submitReviewForm({ name, role, rating, text, phone, email }) {
   const body = new FormData()
-  body.append('_subject', 'Новий відгук — Sezam')
+  body.append('_subject', 'Новий відгук — Svitart Deko')
   body.append('_template', 'table')
   body.append('_captcha', 'false')
   body.append('Ім\'я', name)

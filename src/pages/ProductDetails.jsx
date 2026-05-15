@@ -36,7 +36,7 @@ export default function ProductDetails() {
       }}
     >
       <SeoHead
-        title={`${product.title} — ${cat?.title || 'Продукція'} | Sezam Харків`}
+        title={`${product.title} — ${cat?.title || 'Продукція'} | Svitart Deko Харків`}
         description={product.shortDescription}
         canonicalPath={canonicalPath}
         ogImage={product.image}

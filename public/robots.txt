@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sezam-kharkiv.com/sitemap.xml
+Sitemap: https://svitart-deko.com.ua/sitemap.xml
